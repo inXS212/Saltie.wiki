@@ -2,6 +2,16 @@
 
 _This documentation might see other changes in the near futur, anyways here is Saltie's Wiki For Ya ;)._
 
+# Setup Instructions
+
+[Setup](https://github.com/SaltieRL/Saltie/wiki/Setup).
+
+# Running Instructions
+
+[Run it](https://github.com/SaltieRL/Saltie/wiki/Setup#running-instructions).
+
+# Description and Goals
+
 Our purpose is to make an open-source framework to enable the creation of Rocket League bots using machine learning. Feel free to download the repository and test it yourself, but never republish it without permission of the owner! This framework uses the features of RLBot to get its inputs and give its outputs. As there is no consensus as to the best way to train a machine learning bot for Rocket League, multiple avenues are currently being explored.
 
 On this wiki you can find info about the framework, instructions for how to set up your own bot, some information about the inputs from the bot, and later on probably a lot more!
@@ -21,11 +31,3 @@ All the code used by Saltie are stored in the [bot_code folder](https://github.c
 The [agents folder](https://github.com/SaltieRL/Saltie/tree/master/agents) contains bots you would train copying/record play-troughs.
 
 Everything else is related to [RLBot](https://github.com/RLBot/RLBot), give it a look.
-
-# Setup Instructions
-
-[Setup](https://github.com/SaltieRL/Saltie/wiki/Setup).
-
-# Running Instructions
-
-[Run it](https://github.com/SaltieRL/Saltie/wiki/Setup#running-instructions).
