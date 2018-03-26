@@ -1,23 +1,23 @@
 ### Home 
 
-* [Home](/SaltieRL/Saltie/wiki/Home)
-* [Setup](/SaltieRL/Saltie/wiki/Setup)
-* [FAQ](/SaltieRL/Saltie/wiki/FAQ)
+* [Home](../Home)
+* [Setup](../Setup)
+* [FAQ](../FAQ)
 
 ### Core Ideas
 
-* [Diagram](/SaltieRL/Saltie/wiki/Core_Diagram)
-* [Inputs](/SaltieRL/Saltie/wiki/Core_Inputs)
+* [Diagram](../Core_Diagram)
+* [Inputs](../Core_Inputs)
 * ...
 
 ### Documentation by Folders
 
-* [Conversions folder](/SaltieRL/Saltie/wiki/Doc_Conversions)
-* [Livedata](/SaltieRL/Saltie/wiki/Doc_Livedata)
-* [ModelHelpers folder](/SaltieRL/Saltie/wiki/Doc_ModelHelpers)
-* [Model folder](/SaltieRL/Saltie/wiki/Doc_Model)
-* [Trainer folder](/SaltieRL/Saltie/wiki/Doc_Trainer)
-* [saltie.py](/SaltieRL/Saltie/wiki/Doc_saltie)
+* [Conversions folder](../Doc_Conversions)
+* [Livedata](../Doc_Livedata)
+* [ModelHelpers folder](../Doc_ModelHelpers)
+* [Model folder](../Doc_Model)
+* [Trainer folder](../Doc_Trainer)
+* [saltie.py](../Doc_saltie)
 
 ### Links
 
