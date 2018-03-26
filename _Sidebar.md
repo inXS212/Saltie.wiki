@@ -6,7 +6,7 @@
 
 ### Core Ideas
 
-* [Input](https://github.com/SaltieRL/Saltie/wiki/Core_Inputs)
+* [Inputs](https://github.com/SaltieRL/Saltie/wiki/Core_Inputs)
 * ...
 
 ### Documentation by Folders
