@@ -71,3 +71,5 @@ _Refer to [RLBot](https://github.com/RLBot/RLBot/wiki/Setup-Instructions-(curren
 * Enjoy
 
 As you run the RLBot runner.py, you will be recording data. We have a leaderboard exposing who exported the most replays, to have your name displayed on it, change in `rlbot.cfg` `[User Info] username = unknown` to your username.
+
+check out your position on the [Saltie Leaderboard](http://saltie.tk:5000/)
