@@ -14,24 +14,18 @@ If you want to train in a reinforcement maner, there is room for improvements. W
 
 ### Brief root presentation
 
-There are multiples bot config files stored in root([saltie.cfg](https://github.com/inXS212/Saltie/blob/master/saltie.cfg), [saltie2.cfg](https://github.com/inXS212/Saltie/blob/master/saltie2.cfg), [saltieRNN.cfg](https://github.com/inXS212/Saltie/blob/master/saltieRNN.cfg), [saltiek.cfg](https://github.com/inXS212/Saltie/blob/master/saltiek.cfg), [tutor_bot.cfg](https://github.com/inXS212/Saltie/blob/master/tutor_bot.cfg),... ) because depending on which model you want to use there are different sets of parameters you would need to input.(layer numbers, layer size, is_learning, ...). 
+There are multiples bot config files stored in root([saltie.cfg](https://github.com/SaltieRL/Saltie/blob/master/saltie.cfg), [saltie2.cfg](https://github.com/SaltieRL/Saltie/blob/master/saltie2.cfg), [saltieRNN.cfg](https://github.com/SaltieRL/Saltie/blob/master/saltieRNN.cfg), [saltiek.cfg](https://github.com/SaltieRL/Saltie/blob/master/saltiek.cfg), [tutor_bot.cfg](https://github.com/SaltieRL/Saltie/blob/master/tutor_bot.cfg),... ) because depending on which model you want to use there are different sets of parameters you would need to input.(layer numbers, layer size, is_learning, ...). 
 
-All the code used by Saltie are stored in the [bot_code folder](https://github.com/inXS212/Saltie/tree/master/bot_code).
+All the code used by Saltie are stored in the [bot_code folder](https://github.com/SaltieRL/Saltie/tree/master/bot_code).
 
-The [agents folder](https://github.com/inXS212/Saltie/tree/master/agents) contains bots you would train copying/record play-troughs.
+The [agents folder](https://github.com/SaltieRL/Saltie/tree/master/agents) contains bots you would train copying/record play-troughs.
 
 Everything else is related to [RLBot](https://github.com/RLBot/RLBot), give it a look over there.
 
+# Setup Instructions
+
+[Setup](https://github.com/SaltieRL/Saltie/wiki/Setup).
+
 # Running Instructions
 
-_Refer to [RLBot](https://github.com/RLBot/RLBot/wiki/Setup-Instructions-(current)#running-bots) for Debuging and Running it_
-
-* Start Rocket League
-* Execute in your root, as admin `RLBot_Injector.exe` and wait for activation confirmation
-* Then you can either start an exibition match with defined parameters or not (the next command will start one with default parameters)
-* Execute in your root `python runner.py`
-* Enjoy
-
-As you run the RLBot runner.py, you will be recording data. We have a leaderboard exposing who exported the most replays, to have your name displayed on it, change in `rlbot.cfg` `[User Info] username = unknown` to your username.
-
-check out your position on the [Saltie Leaderboard](http://saltie.tk:5000/)
+[Run it](https://github.com/SaltieRL/Saltie/wiki/Setup#Running_Instructions).
