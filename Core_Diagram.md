@@ -3,7 +3,7 @@
 [Diagram_V1](https://github.com/inXS212/Saltie/wiki/saltie_framework.pdf)
 
 ##Test2
-[Diagram](https://github.com/inXS212/Saltie/wiki/saltie_framework.pdf)
+![Diagram](https://github.com/inXS212/Saltie/wiki/saltie_framework.pdf)
 
 ##Test3
 <p align="center">
