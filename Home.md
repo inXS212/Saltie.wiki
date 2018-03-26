@@ -31,9 +31,9 @@ Make sure you have Tensorflow installed (CPU minimum, GPU recommended) : [page](
 
 for GPU make sure you have correct an NVIDIA Card and CUDA Driver up to date
 
-If you have Tensorflow 1.5, use : CuDNN 7 CUDA 9
+If you have Tensorflow 1.5, use : CuDNN 7 ; CUDA 9
 
-If Tensorflow < 1.5 : [CUDNN 6](https://developer.nvidia.com/compute/machine-learning/cudnn/secure/v6/prod/8.0_20170307/cudnn-8.0-windows10-x64-v6.0-zip) [CUDA 8](https://developer.nvidia.com/cuda-80-ga2-download-archive)
+If Tensorflow < 1.5 : [CUDNN 6](https://developer.nvidia.com/compute/machine-learning/cudnn/secure/v6/prod/8.0_20170307/cudnn-8.0-windows10-x64-v6.0-zip) ; [CUDA 8](https://developer.nvidia.com/cuda-80-ga2-download-archive)
 
 Install requests: `pip install requests`
 
