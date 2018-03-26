@@ -2,6 +2,12 @@ Welcome to the Saltie wiki!
 
 This will be the documentations for Saltie's code.
 
+Welcome to the Saltie wiki!
+
+Our purpose is to make an open-source Rocket League bot. Feel free to download the repository and test it yourself, but never republish it without permission of the owner! This bot uses the features of the RLBot framework to get its inputs and give its outputs. It has yet to be decided what kind of machine learning we are going to use to get that outputs, since we first want to try which ones are most effective.
+
+On this wiki you can find info about the bot, instructions for how to setup your own bot, some information about the inputs from the bot, and later on probably a lot more!
+
 ### How our bot learns
 
 This bot mainly learns from mimic. it tries to act the same way as other bots would. this is why we records games, recording games makes the data easier to manipulate, which is easier to train on. instead of having one game running in realtime, we can train on multiple games at the same time, with an unlimited control over pace, Giving impressive results in learning capacities.
