@@ -1,4 +1,4 @@
 # Documentation by Folders
-* [conversions folder]()
+* [conversions folder](https://github.com/inXS212/Saltie/wiki/Conversions)
 * 
 * 
