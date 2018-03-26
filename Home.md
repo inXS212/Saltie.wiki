@@ -43,17 +43,17 @@ Install requests: `pip install requests`
 
 ### Streamers
 
-As you want your Chat to enjoy your stream, you might want to have cool graphs displaying statistics about the bot performances. for this you would need to :
+You can get cool graphs displaying statistics about the bot performances (to make up to your viewers for making them endure you). To display these graphs, you will need pyqtgraph.
 
-install pyqtgraph : `pip install pyqtgraph`
+Install pyqtgraph: `pip install pyqtgraph`
 
 Run the fancy graph in a separate window by running `python live_graph.py` from the livedata directory. This can be run before or after runner.py.
 
 ### Trainers
 
-If you would like to train your own bot you will need to install tqdm for timing info
+If you would like to train your own bot you will need to install tqdm for timing info.
 
-Install tqdm `pip install tqdm`
+Install tqdm: `pip install tqdm`
 
 
 ### Developers 
@@ -62,7 +62,7 @@ Most of us are using an IDE and starting the project at root level. The trainers
 
 # Running Instructions
 
-_Refer to [RLBot](https://github.com/RLBot/RLBot/wiki/Setup-Instructions-(current)#running-bots) for Debuging and Running it_
+_Refer to [RLBot](https://github.com/RLBot/RLBot/wiki/Setup-Instructions-(current)#running-bots) for Debugging and Running it_
 
 * Start Rocket League
 * Execute `RLBot_Injector.exe`(in the root folder) as admin. A window should pop up confirming activation.
