@@ -2,15 +2,15 @@
 
 _This will be the documentations for Saltie's code._
 
-Our purpose is to make an open-source Rocket League bot. Feel free to download the repository and test it yourself, but never republish it without permission of the owner! This bot uses the features of the RLBot framework to get its inputs and give its outputs. It has yet to be decided what kind of machine learning we are going to use to get that outputs, since we first want to try which ones are most effective.
+Our purpose is to make an open-source framework to enable the creation of Rocket League bots using machine learning. Feel free to download the repository and test it yourself, but never republish it without permission of the owner! This framework uses the features of RLBot to get its inputs and give its outputs. As there is no consensus as to the best way to train a machine learning bot for Rocket League, multiple avenues are currently being explored.
 
-On this wiki you can find info about the bot, instructions for how to setup your own bot, some information about the inputs from the bot, and later on probably a lot more!
+On this wiki you can find info about the framework, instructions for how to set up your own bot, some information about the inputs from the bot, and later on probably a lot more!
 
 ### How our bot learns
 
-This bot mainly learns from mimic. it tries to act the same way as other bots would. this is why we records games, recording games makes the data easier to manipulate, which is easier to train on. instead of having one game running in realtime, we can train on multiple games at the same time, with an unlimited control over pace, Giving impressive results in learning capacities.
+This bot mainly learns through mimicry. It learns to play Rocket League by learning to output the same controls as other bots. Thus, we record games where other bots play against each other to obtain sufficient training data. Recording games also makes the data easier to manipulate (such as if new features were made based on existing ones). Instead of having one game running in realtime, Saltie trains on multiple games simultaneously, hugely improving its learning capacities.
 
-If you want to train in a reinforcement maner, there is room for improvements. We aim for supervised learning first, because it gives us a baseline, where the bot can start reinforce and improve itself.
+If you want to train in a reinforcement manner, Saltie's framework provides a good start for integration with RLbot. Supervised learning is the current priority because it gives us a baseline, from which the bot can start improving itself.
 
 ### Brief root presentation
 
@@ -31,9 +31,9 @@ _Since theses scripts include RLBot._
 
 For this project you will need python3 : [page](https://www.python.org/download/releases/3.0/) ; [windows download](https://www.python.org/ftp/python/3.6.4/python-3.6.4.exe)
 
-Make sure you have Tensorflow installed (CPU minimum, GPU recommended) : [page]() ; CPU => `pip install tensorflow` GPU => `pip install tensorflow-gpu`
+Make sure you have Tensorflow installed (CPU minimum, GPU recommended) : [page](https://www.tensorflow.org/install/install_windows) ; CPU => `pip install tensorflow` GPU => `pip install tensorflow-gpu`
 
-for GPU make sure you have correct an NVIDIA Card and CUDA Driver up to date
+If using the GPU version, make sure you have a supported NVIDIA Card and that your CUDA Driver up to date.
 
 If you have Tensorflow 1.5, use : CuDNN 7 ; CUDA 9
 
@@ -65,11 +65,11 @@ Most of us are using an IDE and starting the project at root level. The trainers
 _Refer to [RLBot](https://github.com/RLBot/RLBot/wiki/Setup-Instructions-(current)#running-bots) for Debuging and Running it_
 
 * Start Rocket League
-* Execute in your root, as admin `RLBot_Injector.exe` and wait for activation confirmation
-* Then you can either start an exibition match with defined parameters or not (the next command will start one with default parameters)
-* Execute in your root `python runner.py`
+* Execute `RLBot_Injector.exe`(in the root folder) as admin. A window should pop up confirming activation.
+* Then you can either start an exhibition match, optionally with defined parameters 
+* Execute `python runner.py` in your root folder. This runs Saltie with the default parameters.
 * Enjoy
 
-As you run the RLBot runner.py, you will be recording data. We have a leaderboard exposing who exported the most replays, to have your name displayed on it, change in `rlbot.cfg` `[User Info] username = unknown` to your username.
+As you run `runner.py`, you will record and upload data. We have a leaderboard showing who has created the most replays. To have your name displayed on it, change `[User Info] username = unknown` in `rlbot.cfg` to your desired username.
 
-check out your position on the [Saltie Leaderboard](http://saltie.tk:5000/)
+Check out your position on the [Saltie Leaderboard](http://saltie.tk:5000/)
