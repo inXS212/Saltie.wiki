@@ -6,6 +6,7 @@
 
 ### Core Ideas
 
+* [Diagram](https://github.com/inXS212/Saltie/wiki/Core_Diagram)
 * [Inputs](https://github.com/SaltieRL/Saltie/wiki/Core_Inputs)
 * ...
 
