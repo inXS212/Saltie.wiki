@@ -60,14 +60,10 @@ Most of us are using an IDE and starting the project at root level. The trainers
 
 _Refer to [RLBot](https://github.com/RLBot/RLBot/wiki/Setup-Instructions-(current)#running-bots) for Debuging and Running it_
 
-Start Rocket League
-
-Execute in your root, as admin `RLBot_Injector.exe` and wait for activation confirmation
-
-Then you can either start an exibition match with defined parameters or not (the next command will start one with default parameters)
-
-Execute in your root `python runner.py`
-
-Enjoy your bot
+* Start Rocket League
+* Execute in your root, as admin `RLBot_Injector.exe` and wait for activation confirmation
+* Then you can either start an exibition match with defined parameters or not (the next command will start one with default parameters)
+* Execute in your root `python runner.py`
+* Enjoy your bot
 
 As you run the RLBot runner.py, you will be recording data. We have a leaderboard exposing who exported the most replays, to have your name displayed on it, change in `rlbot.cfg` `[User Info] username = unknown` to your username.
